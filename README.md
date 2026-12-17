@@ -7,7 +7,7 @@ Application web développée en binôme exploitant **MongoDB** (index géospatia
 - `data/generate_data.py` : génération des données fictives immobilières au format GeoJSON et création des index (`2dsphere` sur `localisation` et index composé).
 - `backend/queries.py` : requêtes NoSQL (`$geoNear`, filtres combinés, agrégations par quartier et par type de bien, opérations CRUD).
 - `backend/main.py` : API REST FastAPI avec validation Pydantic et gestion des erreurs.
-- `frontend/app.py` : interface Streamlit (recherche par rayon avec cercle sur la carte Folium, filtres combinés, statistiques par quartier et formulaire d'ajout d'annonce).
+- `frontend/app.py` : interface Streamlit (recherche par rayon avec cercle sur la carte Folium (qui s'appuie sur Leaflet pour le rendu cartographique interactif) , filtres combinés, statistiques par quartier et formulaire d'ajout d'annonce).
 - `.env` : variables d'environnement locales (`MONGO_URI`, `DB_NAME`, `API_URL`).
 
 ## Installation et lancement
